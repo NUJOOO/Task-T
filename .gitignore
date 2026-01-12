@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.DotSettings.user
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+wwwroot/uploads/
+*.log
+appsettings.Development.json
